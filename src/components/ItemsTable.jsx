@@ -38,7 +38,7 @@ export default function ItemsTable({ statusId }) {
       </div>
 
       {/* Desktop table */}
-      <div className="hidden md:block">
+      <div className="hidden lg:block">
         <table className="w-full table-fixed text-sm">
           <colgroup>
             <col className="w-9" />
@@ -136,7 +136,7 @@ export default function ItemsTable({ statusId }) {
       </div>
 
       {/* Mobile cards */}
-      <ul className="divide-y divide-slate-100 md:hidden">
+      <ul className="divide-y divide-slate-100 lg:hidden">
         {order.items.map((item) => {
           const open = expanded === item.id
           return (
