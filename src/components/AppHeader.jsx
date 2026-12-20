@@ -1,4 +1,4 @@
-import { CircleHelp, Droplets, LifeBuoy } from 'lucide-react'
+import { Droplets, LifeBuoy } from 'lucide-react'
 
 export default function AppHeader() {
   return (

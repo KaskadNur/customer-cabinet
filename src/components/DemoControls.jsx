@@ -1,4 +1,3 @@
-import { useState } from 'react'
 import { DEMO_PROCESSING_STATES } from '../data/statuses'
 import { order } from '../data/order'
 
